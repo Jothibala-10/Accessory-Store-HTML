@@ -1,0 +1,221 @@
+*{
+   margin: 0%;
+   padding: 0%;
+}
+nav{
+    background-color: rgb(19, 219, 109);
+    color: black;
+    padding: 10px;
+}
+
+li,ul,h1{
+    display: inline;
+}
+
+ul{
+    margin-left: 70%;
+}
+
+li{
+    color: black;
+    cursor: pointer;
+}
+
+li:hover{
+    color: white;
+
+}
+
+input{
+    width: 60%;
+    padding: 10px;
+}
+
+.search{
+    margin-top: 50px;
+    text-align: center;
+}
+
+.box{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    margin-left: 70px;
+    margin-top: 60px;
+    width: 220px;
+}
+.box2{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    margin-left: 20px;
+    margin-top: 60px;
+    width: 220px;
+}
+
+img{
+    width: 220px;
+    height: 220px   ;
+}
+
+.box3{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    margin-left: 20px;
+    margin-top: 60px;
+    width: 220px;
+}
+
+.box4{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    margin-left: 20px;
+    margin-top: 60px;
+    width: 220px;
+}
+
+.box5{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    margin-left: 20px;
+    margin-top: 60px;
+    width: 220px;
+}
+
+.box6{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    margin-left: 70px;
+    margin-top: 60px;
+    width: 220px;
+}
+
+.box7{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    margin-left: 20px;
+    margin-top: 60px;
+    width: 220px;
+}
+
+.box8{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    margin-left: 20px;
+    margin-top: 60px;
+    width: 220px;
+}
+
+.box9{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    margin-left: 20px;
+    margin-top: 60px;
+    width: 220px;
+}
+
+.box10{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    margin-left: 20px;
+    margin-top: 60px;
+    width: 220px;
+}
+
+.box:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.box2:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.box3:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.box4:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.box5:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.box6:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.box7:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.box8:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.box9:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.box10:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.about{
+    text-align: center;
+    padding: 40px;
+    padding-top: 40px;
+}
+
+p{
+    padding-top: 40px;
+}
+
+.contact{
+    background-color: rgb(10, 9, 9);
+    color: white;
+    text-align: center;
+}
+
+h5{
+   padding: 30px;
+}
