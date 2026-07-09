@@ -34,12 +34,6 @@ Accessory-Store/
 2. Open `index.html` in any web browser.
 3. Explore the Accessory Store website.
 
-## 📸 Preview
-
-<img width="100%" alt="Project Preview" src="preview.png">
-
-> Replace `preview.png` with a screenshot of your project.
-
 ## 🎯 Learning Objectives
 
 - HTML page structure
